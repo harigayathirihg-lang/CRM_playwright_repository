@@ -1,0 +1,5 @@
+class viewticket{
+       constructor(page){
+            
+       }
+}
